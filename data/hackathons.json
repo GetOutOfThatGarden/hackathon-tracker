@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "name": "Solana Privacy Hackathon",
+    "date": "2026-02-28",
+    "deadline": "2026-02-20",
+    "status": "Results Out",
+    "result": "Pending",
+    "prize_pool": "$50,000",
+    "project_name": "",
+    "notes": "Privacy-focused dApps on Solana",
+    "url": "https://solana.com/hackathon/privacy",
+    "created_at": "2026-02-17T03:44:00"
+  },
+  {
+    "id": 2,
+    "name": "Colosseum Agent Hackathon",
+    "date": "2026-02-25",
+    "deadline": "2026-02-20",
+    "status": "Submitted",
+    "result": "",
+    "prize_pool": "$30,000",
+    "project_name": "MinKYC",
+    "notes": "Agent-based KYC solution using AI",
+    "url": "https://colosseum.org/hackathon",
+    "created_at": "2026-02-17T03:44:00"
+  },
+  {
+    "id": 3,
+    "name": "Solana Mobile Hackathon",
+    "date": "2026-03-09",
+    "deadline": "2026-03-09",
+    "status": "Not Started",
+    "result": "",
+    "prize_pool": "$100,000",
+    "project_name": "",
+    "notes": "Mobile-first Solana apps. 20 days left!",
+    "url": "https://solana.com/hackathon/mobile",
+    "created_at": "2026-02-17T03:44:00"
+  },
+  {
+    "id": 4,
+    "name": "Superteam Earn Open Innovation Track",
+    "date": "2026-03-31",
+    "deadline": "2026-03-25",
+    "status": "Not Started",
+    "result": "",
+    "prize_pool": "$25,000",
+    "project_name": "",
+    "notes": "Open innovation projects on Solana ecosystem",
+    "url": "https://earn.superteam.fun",
+    "created_at": "2026-02-17T03:44:00"
+  }
+]
